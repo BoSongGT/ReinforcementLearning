@@ -272,3 +272,5 @@ The *lecture videos* (in Chinese) are online. Please check our Bilibili channel 
 **(Aug 2022) First draft**
 
 The first draft of the book is online.
+
+<!-- Auto-update: 2025-10-10T15:57:14.506152 -->
